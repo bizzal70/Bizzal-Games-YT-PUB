@@ -1690,5 +1690,17 @@
       ],
       "tts_voice_id": "sage"
     }
+  },
+  "2026-11-29": {
+    "encounter_seed": {
+      "angle": "twist",
+      "voice": "friendly_vet",
+      "tone": "heroic",
+      "persona": "dm_story_coach",
+      "spice": [
+        "deadpan"
+      ],
+      "tts_voice_id": "alloy"
+    }
   }
 }

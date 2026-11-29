@@ -1560,5 +1560,17 @@
       "spice": [],
       "tts_voice_id": "onyx"
     }
+  },
+  "2026-11-29": {
+    "monster_tactic": {
+      "angle": "how_to_counter",
+      "voice": "chaos_herald",
+      "tone": "gritty",
+      "persona": "tactical_analyst",
+      "spice": [
+        "deadpan"
+      ],
+      "tts_voice_id": "fable"
+    }
   }
 }
