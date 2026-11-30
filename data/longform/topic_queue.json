@@ -1,6 +1,105 @@
 [
   {
     "system": "dnd5e",
+    "title": "Divine Warriors: Paladin's New Vows",
+    "angle": "Explore the updated Paladin vows introduced in the 2024 rules.",
+    "rationale": "The focus on divine warriors in recent articles highlights a renewed interest in the Paladin class.",
+    "fixture_hint": "class",
+    "search_keyword": "Divine warriors take over EN5ider Magazine",
+    "created_date": "2026-11-30",
+    "status": "pending",
+    "brief_id": "621b1ad97acc"
+  },
+  {
+    "system": "dnd5e",
+    "title": "D&D's EU Shipping Barriers: A New Rule for Trade",
+    "angle": "Analyze how in-game trade rules can reflect real-world shipping barriers.",
+    "rationale": "Recent discussions on EU shipping highlight the importance of trade rules in campaigns.",
+    "fixture_hint": "rule",
+    "search_keyword": "Podcast #425 livestream: Dragonmeet, D&D fiction, EU shipping barriers",
+    "created_date": "2026-11-30",
+    "status": "pending",
+    "brief_id": "d337c216ea5a"
+  },
+  {
+    "system": "dnd5e",
+    "title": "Nominate Your Anticipated Spells: 2027's Top Picks",
+    "angle": "Discuss the most anticipated spells expected to revolutionize gameplay in 2027.",
+    "rationale": "With nominations for anticipated RPG elements, players are curious about upcoming spells.",
+    "fixture_hint": "spell",
+    "search_keyword": "Nominate your MOST ANTICIPATED RPG of 2027",
+    "created_date": "2026-11-30",
+    "status": "pending",
+    "brief_id": "a0cce7f356a9"
+  },
+  {
+    "system": "shadowdark",
+    "title": "Mystic Punks: A New Breed of Shadowdark Rogues",
+    "angle": "Delve into the unique abilities of the Mystic Punks and their impact on gameplay.",
+    "rationale": "The mention of Mystic Punks suggests a trend towards unconventional character classes.",
+    "fixture_hint": "class",
+    "search_keyword": "Damn you, Mystic Punks!",
+    "created_date": "2026-11-30",
+    "status": "pending",
+    "brief_id": "a88ce6ccf5de"
+  },
+  {
+    "system": "shadowdark",
+    "title": "Shadowdark's Tactical Gifts: Game Master Tools for 2026",
+    "angle": "Highlight new tools and items designed for Game Masters in Shadowdark.",
+    "rationale": "Gift ideas for Game Masters suggest new tactical tools are trending.",
+    "fixture_hint": "item",
+    "search_keyword": "RPG Evolution: Gift ideas for Game Masters (2026)",
+    "created_date": "2026-11-30",
+    "status": "pending",
+    "brief_id": "b130a0fcb55a"
+  },
+  {
+    "system": "shadowdark",
+    "title": "Elementary Tactics: Shadowdark's New Detectives",
+    "angle": "Examine the new detective mechanics and their strategic use in campaigns.",
+    "rationale": "Inspired by the Elementary theme, there's interest in strategic detective roles.",
+    "fixture_hint": "rule",
+    "search_keyword": "RPG Evolution: Elementary, my dear DM",
+    "created_date": "2026-11-30",
+    "status": "pending",
+    "brief_id": "498bd3c6d333"
+  },
+  {
+    "system": "dcc",
+    "title": "DCC's Wrath & Glory: Unleashing Celestial Spells",
+    "angle": "Investigate newly introduced celestial spells and their game-changing effects.",
+    "rationale": "Recent RPG print news features Wrath & Glory, indicating new celestial magic.",
+    "fixture_hint": "spell",
+    "search_keyword": "RPG Print News – Wrath & Glory, Delta Green, Fear Itself, and More",
+    "created_date": "2026-11-30",
+    "status": "pending",
+    "brief_id": "71ae0734e2ec"
+  },
+  {
+    "system": "dcc",
+    "title": "The Mystic Path: New DCC Classes Explored",
+    "angle": "Focus on new class introductions and their unique abilities in DCC.",
+    "rationale": "The mention of Mystic Punks hints at new, mysterious class options gaining traction.",
+    "fixture_hint": "class",
+    "search_keyword": "Damn you, Mystic Punks!",
+    "created_date": "2026-11-30",
+    "status": "pending",
+    "brief_id": "bb9b8f7e5fa2"
+  },
+  {
+    "system": "dcc",
+    "title": "Wyrm's Fury: Dragon Magic Unveiled in DCC",
+    "angle": "Analyze the new dragon-based spells and their strategic impact.",
+    "rationale": "With dragon-themed content trending, dragon magic in DCC is a timely topic.",
+    "fixture_hint": "spell",
+    "search_keyword": "Podcast #425 livestream: Dragonmeet, D&D fiction, EU shipping barriers",
+    "created_date": "2026-11-30",
+    "status": "pending",
+    "brief_id": "851882e11f66"
+  },
+  {
+    "system": "dnd5e",
     "title": "D&D 5e's Universe Beyond: Amanda Hamon's Influence",
     "angle": "Explore how Amanda Hamon's promotion could influence the design of D&D 5e's Universes Beyond line.",
     "rationale": "Amanda Hamon's promotion is a fresh development, and her future design choices might shape upcoming releases.",
