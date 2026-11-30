@@ -1702,5 +1702,17 @@
       ],
       "tts_voice_id": "alloy"
     }
+  },
+  "2026-11-30": {
+    "rules_myth": {
+      "angle": "myth_vs_rule",
+      "voice": "friendly_vet",
+      "tone": "dry",
+      "persona": "rules_referee",
+      "spice": [
+        "deadpan"
+      ],
+      "tts_voice_id": "ash"
+    }
   }
 }

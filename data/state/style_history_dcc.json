@@ -1572,5 +1572,15 @@
       ],
       "tts_voice_id": "fable"
     }
+  },
+  "2026-11-30": {
+    "spell_use_case": {
+      "angle": "spell_check_range",
+      "voice": "survival_coach",
+      "tone": "gritty",
+      "persona": "chaos_arcane_coach",
+      "spice": [],
+      "tts_voice_id": "ash"
+    }
   }
 }
