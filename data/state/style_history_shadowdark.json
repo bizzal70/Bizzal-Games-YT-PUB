@@ -1714,5 +1714,15 @@
       ],
       "tts_voice_id": "onyx"
     }
+  },
+  "2026-12-01": {
+    "rules_myth": {
+      "angle": "dm_callout",
+      "voice": "strict_referee",
+      "tone": "dry",
+      "persona": "rules_referee",
+      "spice": [],
+      "tts_voice_id": "onyx"
+    }
   }
 }

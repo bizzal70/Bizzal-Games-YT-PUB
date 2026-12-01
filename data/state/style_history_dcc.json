@@ -1582,5 +1582,15 @@
       "spice": [],
       "tts_voice_id": "ash"
     }
+  },
+  "2026-12-01": {
+    "rules_ruling": {
+      "angle": "luck_burn_timing",
+      "voice": "survival_coach",
+      "tone": "neutral",
+      "persona": "rules_referee",
+      "spice": [],
+      "tts_voice_id": "echo"
+    }
   }
 }
