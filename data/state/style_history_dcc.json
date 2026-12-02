@@ -1592,5 +1592,15 @@
       "spice": [],
       "tts_voice_id": "echo"
     }
+  },
+  "2026-12-02": {
+    "item_spotlight": {
+      "angle": "clever_use",
+      "voice": "grim_referee",
+      "tone": "neutral",
+      "persona": "dungeon_gear_mentor",
+      "spice": [],
+      "tts_voice_id": "onyx"
+    }
   }
 }
