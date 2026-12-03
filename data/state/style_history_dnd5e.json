@@ -1736,5 +1736,15 @@
       ],
       "tts_voice_id": "sage"
     }
+  },
+  "2026-12-03": {
+    "spell_use_case": {
+      "angle": "combo_pairing",
+      "voice": "rules_lawyer",
+      "tone": "heroic",
+      "persona": "clever_table_vet",
+      "spice": [],
+      "tts_voice_id": "sage"
+    }
   }
 }

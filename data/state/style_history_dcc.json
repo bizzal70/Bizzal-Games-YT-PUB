@@ -1602,5 +1602,15 @@
       "spice": [],
       "tts_voice_id": "onyx"
     }
+  },
+  "2026-12-03": {
+    "encounter_seed": {
+      "angle": "terrain_feature",
+      "voice": "chaos_herald",
+      "tone": "ominous",
+      "persona": "dm_story_coach",
+      "spice": [],
+      "tts_voice_id": "fable"
+    }
   }
 }

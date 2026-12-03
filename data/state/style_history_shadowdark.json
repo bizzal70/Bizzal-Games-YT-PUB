@@ -1736,5 +1736,17 @@
       ],
       "tts_voice_id": "onyx"
     }
+  },
+  "2026-12-03": {
+    "class_spotlight": {
+      "angle": "early_power_spike",
+      "voice": "grim_warden",
+      "tone": "gritty",
+      "persona": "class_mentor",
+      "spice": [
+        "punchy"
+      ],
+      "tts_voice_id": "echo"
+    }
   }
 }
