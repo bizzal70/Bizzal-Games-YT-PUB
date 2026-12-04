@@ -1612,5 +1612,17 @@
       "spice": [],
       "tts_voice_id": "fable"
     }
+  },
+  "2026-12-04": {
+    "class_spotlight": {
+      "angle": "level_1_survival",
+      "voice": "survival_coach",
+      "tone": "neutral",
+      "persona": "class_mentor",
+      "spice": [
+        "wry"
+      ],
+      "tts_voice_id": "echo"
+    }
   }
 }

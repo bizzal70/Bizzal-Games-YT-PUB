@@ -1748,5 +1748,15 @@
       ],
       "tts_voice_id": "echo"
     }
+  },
+  "2026-12-04": {
+    "monster_tactic": {
+      "angle": "common_mistake",
+      "voice": "grim_warden",
+      "tone": "ominous",
+      "persona": "tactical_analyst",
+      "spice": [],
+      "tts_voice_id": "fable"
+    }
   }
 }
