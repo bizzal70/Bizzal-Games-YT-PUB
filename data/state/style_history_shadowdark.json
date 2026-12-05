@@ -1758,5 +1758,17 @@
       "spice": [],
       "tts_voice_id": "fable"
     }
+  },
+  "2026-12-05": {
+    "rules_ruling": {
+      "angle": "common_table_mistake",
+      "voice": "torchbearer_ref",
+      "tone": "dry",
+      "persona": "rules_referee",
+      "spice": [
+        "wry"
+      ],
+      "tts_voice_id": "nova"
+    }
   }
 }

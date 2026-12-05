@@ -1624,5 +1624,17 @@
       ],
       "tts_voice_id": "echo"
     }
+  },
+  "2026-12-05": {
+    "rules_myth": {
+      "angle": "judge_callout",
+      "voice": "survival_coach",
+      "tone": "neutral",
+      "persona": "rules_referee",
+      "spice": [
+        "punchy"
+      ],
+      "tts_voice_id": "ash"
+    }
   }
 }
