@@ -1770,5 +1770,17 @@
       ],
       "tts_voice_id": "nova"
     }
+  },
+  "2026-12-06": {
+    "item_spotlight": {
+      "angle": "best_user",
+      "voice": "strict_referee",
+      "tone": "dry",
+      "persona": "dungeon_gear_mentor",
+      "spice": [
+        "deadpan"
+      ],
+      "tts_voice_id": "nova"
+    }
   }
 }

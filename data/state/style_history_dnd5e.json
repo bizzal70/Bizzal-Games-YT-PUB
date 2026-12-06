@@ -1768,5 +1768,17 @@
       ],
       "tts_voice_id": "ash"
     }
+  },
+  "2026-12-06": {
+    "encounter_seed": {
+      "angle": "time_pressure",
+      "voice": "friendly_vet",
+      "tone": "heroic",
+      "persona": "dm_story_coach",
+      "spice": [
+        "deadpan"
+      ],
+      "tts_voice_id": "ash"
+    }
   }
 }

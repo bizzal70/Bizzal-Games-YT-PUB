@@ -1636,5 +1636,17 @@
       ],
       "tts_voice_id": "ash"
     }
+  },
+  "2026-12-06": {
+    "monster_tactic": {
+      "angle": "death_roll_odds",
+      "voice": "grim_referee",
+      "tone": "gritty",
+      "persona": "tactical_analyst",
+      "spice": [
+        "wry"
+      ],
+      "tts_voice_id": "onyx"
+    }
   }
 }
