@@ -1,6 +1,105 @@
 [
   {
     "system": "dnd5e",
+    "title": "Urban Druids: Nature's Call in the City",
+    "angle": "Explore how the new urban druid subclass adapts nature magic to bustling cityscapes.",
+    "rationale": "The introduction of the urban druid subclass in D&D Beyond is a hot topic.",
+    "fixture_hint": "class",
+    "search_keyword": "D&D Beyond Drops adds new urban druid subclass",
+    "created_date": "2026-12-07",
+    "status": "pending",
+    "brief_id": "d1b32f2fb9ed"
+  },
+  {
+    "system": "dnd5e",
+    "title": "Hero Forge's Impact on D&D: Custom Miniatures and Gameplay",
+    "angle": "Examine the implications of Wizards of the Coast acquiring Hero Forge for custom miniature integration.",
+    "rationale": "Wizards of the Coast's acquisition of Hero Forge is a major development in the D&D community.",
+    "fixture_hint": "item",
+    "search_keyword": "Wizards of the Coast to acquire Hero Forge",
+    "created_date": "2026-12-07",
+    "status": "pending",
+    "brief_id": "d8288725b09c"
+  },
+  {
+    "system": "dnd5e",
+    "title": "Monsters of the Urban Jungle: New Additions to D&D 5e",
+    "angle": "Dive into the new monsters introduced alongside the urban druid subclass and how they alter urban encounters.",
+    "rationale": "The new monsters released with the urban druid subclass are generating buzz.",
+    "fixture_hint": "creature",
+    "search_keyword": "D&D Beyond Drops adds new urban druid subclass",
+    "created_date": "2026-12-07",
+    "status": "pending",
+    "brief_id": "10728cfd29eb"
+  },
+  {
+    "system": "shadowdark",
+    "title": "Shadowdark's Enchanted Arcanum: Navigating 'Secrets of the Tome'",
+    "angle": "Unpack the new magical items from 'Secrets of the Tome' and their potential in Shadowdark campaigns.",
+    "rationale": "The release of 'Secrets of the Tome' offers fresh content for Shadowdark players.",
+    "fixture_hint": "item",
+    "search_keyword": "Here's Secrets of the Tome's table of contents",
+    "created_date": "2026-12-07",
+    "status": "pending",
+    "brief_id": "c54ceb4d3362"
+  },
+  {
+    "system": "shadowdark",
+    "title": "The Rise of the Urban Rogue in Shadowdark",
+    "angle": "Analyze new rogue mechanics that align with urban settings, enhancing stealth and subterfuge.",
+    "rationale": "Urban themes in TTRPGs are trending, as seen in D&D's new subclass.",
+    "fixture_hint": "class",
+    "search_keyword": "D&D Beyond Drops adds new urban druid subclass",
+    "created_date": "2026-12-07",
+    "status": "pending",
+    "brief_id": "d91bab5d7541"
+  },
+  {
+    "system": "shadowdark",
+    "title": "Exorcisms in Shadowdark: Purging the Dark",
+    "angle": "Investigate the role of exorcism rituals in Shadowdark, providing new ways to tackle supernatural threats.",
+    "rationale": "The mention of exorcisms in ENP 2027 highlights a growing interest in this mechanic.",
+    "fixture_hint": "rule",
+    "search_keyword": "ENP in 2027! Fighters, card games, annuals, ShortQuests, exorcisms",
+    "created_date": "2026-12-07",
+    "status": "pending",
+    "brief_id": "fb23d5176a1b"
+  },
+  {
+    "system": "dcc",
+    "title": "Celestial Fury: DCC's New Divine Spells Unveiled",
+    "angle": "Explore how new celestial spells transform divine magic in Dungeon Crawl Classics.",
+    "rationale": "DCC's recent focus on celestial spells presents exciting new gameplay options.",
+    "fixture_hint": "spell",
+    "search_keyword": "DCC's Wrath & Glory: Unleashing Celestial Spells",
+    "created_date": "2026-12-07",
+    "status": "pending",
+    "brief_id": "a5194618059f"
+  },
+  {
+    "system": "dcc",
+    "title": "Chaos Unleashed: DCC's Latest Spell Dynamics",
+    "angle": "Delve into the chaotic nature of DCC's new spells and their unpredictable effects in gameplay.",
+    "rationale": "The focus on chaos and unpredictability in DCC's spellcasting is a current community interest.",
+    "fixture_hint": "spell",
+    "search_keyword": "DCC's Latest Spell Dynamics: Wasteland Magic Explored",
+    "created_date": "2026-12-07",
+    "status": "pending",
+    "brief_id": "e6e19be59d3c"
+  },
+  {
+    "system": "dcc",
+    "title": "Harmonizing with the Heavens: DCC's Divine Warriors",
+    "angle": "A deep dive into the divine warrior class and how it shapes the combat and roleplay dynamics.",
+    "rationale": "The rise of divine themes in TTRPGs, noted in EN5ider Magazine, aligns with this class's relevance.",
+    "fixture_hint": "class",
+    "search_keyword": "Divine warriors take over EN5ider Magazine",
+    "created_date": "2026-12-07",
+    "status": "pending",
+    "brief_id": "a1e5f05fc81e"
+  },
+  {
+    "system": "dnd5e",
     "title": "Divine Warriors: Paladin's New Vows",
     "angle": "Explore the updated Paladin vows introduced in the 2024 rules.",
     "rationale": "The focus on divine warriors in recent articles highlights a renewed interest in the Paladin class.",
