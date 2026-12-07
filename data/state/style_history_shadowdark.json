@@ -1782,5 +1782,17 @@
       ],
       "tts_voice_id": "nova"
     }
+  },
+  "2026-12-07": {
+    "encounter_seed": {
+      "angle": "twist",
+      "voice": "grim_warden",
+      "tone": "ominous",
+      "persona": "dm_story_coach",
+      "spice": [
+        "wry"
+      ],
+      "tts_voice_id": "fable"
+    }
   }
 }

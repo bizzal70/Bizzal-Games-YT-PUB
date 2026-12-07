@@ -1648,5 +1648,17 @@
       ],
       "tts_voice_id": "onyx"
     }
+  },
+  "2026-12-07": {
+    "spell_use_case": {
+      "angle": "spell_check_range",
+      "voice": "chaos_herald",
+      "tone": "ominous",
+      "persona": "chaos_arcane_coach",
+      "spice": [
+        "wry"
+      ],
+      "tts_voice_id": "fable"
+    }
   }
 }
