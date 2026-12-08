@@ -1794,5 +1794,15 @@
       ],
       "tts_voice_id": "fable"
     }
+  },
+  "2026-12-08": {
+    "rules_myth": {
+      "angle": "dm_callout",
+      "voice": "torchbearer_ref",
+      "tone": "dry",
+      "persona": "rules_referee",
+      "spice": [],
+      "tts_voice_id": "coral"
+    }
   }
 }

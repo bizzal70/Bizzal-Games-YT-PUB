@@ -1790,5 +1790,17 @@
       "spice": [],
       "tts_voice_id": "alloy"
     }
+  },
+  "2026-12-08": {
+    "class_spotlight": {
+      "angle": "subclass_identity",
+      "voice": "rules_lawyer",
+      "tone": "heroic",
+      "persona": "class_mentor",
+      "spice": [
+        "punchy"
+      ],
+      "tts_voice_id": "sage"
+    }
   }
 }
