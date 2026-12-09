@@ -1804,5 +1804,17 @@
       "spice": [],
       "tts_voice_id": "coral"
     }
+  },
+  "2026-12-09": {
+    "spell_use_case": {
+      "angle": "best_moment",
+      "voice": "torchbearer_ref",
+      "tone": "gritty",
+      "persona": "arcane_survival_coach",
+      "spice": [
+        "sardonic"
+      ],
+      "tts_voice_id": "echo"
+    }
   }
 }

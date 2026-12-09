@@ -1802,5 +1802,17 @@
       ],
       "tts_voice_id": "sage"
     }
+  },
+  "2026-12-09": {
+    "monster_tactic": {
+      "angle": "common_mistake",
+      "voice": "gritty_dm",
+      "tone": "gritty",
+      "persona": "tactical_analyst",
+      "spice": [
+        "punchy"
+      ],
+      "tts_voice_id": "onyx"
+    }
   }
 }
