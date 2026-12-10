@@ -1816,5 +1816,17 @@
       ],
       "tts_voice_id": "echo"
     }
+  },
+  "2026-12-10": {
+    "class_spotlight": {
+      "angle": "party_role_pivot",
+      "voice": "grim_warden",
+      "tone": "dry",
+      "persona": "class_mentor",
+      "spice": [
+        "wry"
+      ],
+      "tts_voice_id": "nova"
+    }
   }
 }

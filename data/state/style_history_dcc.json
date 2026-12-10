@@ -1682,5 +1682,15 @@
       ],
       "tts_voice_id": "ash"
     }
+  },
+  "2026-12-10": {
+    "encounter_seed": {
+      "angle": "three_beats",
+      "voice": "chaos_herald",
+      "tone": "ominous",
+      "persona": "dm_story_coach",
+      "spice": [],
+      "tts_voice_id": "onyx"
+    }
   }
 }
