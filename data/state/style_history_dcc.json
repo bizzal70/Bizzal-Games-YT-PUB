@@ -1692,5 +1692,17 @@
       "spice": [],
       "tts_voice_id": "onyx"
     }
+  },
+  "2026-12-11": {
+    "class_spotlight": {
+      "angle": "level_1_survival",
+      "voice": "chaos_herald",
+      "tone": "neutral",
+      "persona": "class_mentor",
+      "spice": [
+        "sardonic"
+      ],
+      "tts_voice_id": "onyx"
+    }
   }
 }

@@ -1828,5 +1828,17 @@
       ],
       "tts_voice_id": "nova"
     }
+  },
+  "2026-12-11": {
+    "monster_tactic": {
+      "angle": "counterplay",
+      "voice": "grim_warden",
+      "tone": "gritty",
+      "persona": "tactical_analyst",
+      "spice": [
+        "punchy"
+      ],
+      "tts_voice_id": "onyx"
+    }
   }
 }
