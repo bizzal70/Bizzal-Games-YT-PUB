@@ -1704,5 +1704,17 @@
       ],
       "tts_voice_id": "onyx"
     }
+  },
+  "2026-12-12": {
+    "rules_myth": {
+      "angle": "why_people_get_it_wrong",
+      "voice": "grim_referee",
+      "tone": "gritty",
+      "persona": "rules_referee",
+      "spice": [
+        "punchy"
+      ],
+      "tts_voice_id": "onyx"
+    }
   }
 }

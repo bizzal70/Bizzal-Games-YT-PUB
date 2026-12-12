@@ -1840,5 +1840,17 @@
       ],
       "tts_voice_id": "onyx"
     }
+  },
+  "2026-12-12": {
+    "rules_ruling": {
+      "angle": "edge_case",
+      "voice": "torchbearer_ref",
+      "tone": "dry",
+      "persona": "rules_referee",
+      "spice": [
+        "wry"
+      ],
+      "tts_voice_id": "coral"
+    }
   }
 }
