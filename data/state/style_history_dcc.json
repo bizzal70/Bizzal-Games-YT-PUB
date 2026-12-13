@@ -1716,5 +1716,15 @@
       ],
       "tts_voice_id": "onyx"
     }
+  },
+  "2026-12-13": {
+    "monster_tactic": {
+      "angle": "how_it_wins",
+      "voice": "chaos_herald",
+      "tone": "gritty",
+      "persona": "tactical_analyst",
+      "spice": [],
+      "tts_voice_id": "fable"
+    }
   }
 }
