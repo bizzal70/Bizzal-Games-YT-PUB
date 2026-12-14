@@ -1862,5 +1862,15 @@
       "spice": [],
       "tts_voice_id": "echo"
     }
+  },
+  "2026-12-14": {
+    "encounter_seed": {
+      "angle": "three_beats",
+      "voice": "grim_warden",
+      "tone": "ominous",
+      "persona": "dm_story_coach",
+      "spice": [],
+      "tts_voice_id": "onyx"
+    }
   }
 }
