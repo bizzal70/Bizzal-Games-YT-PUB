@@ -1,6 +1,105 @@
 [
   {
     "system": "dnd5e",
+    "title": "Unearthed Arcana: Underdark Subclasses Revamped",
+    "angle": "Explore the new mechanics and features of the overhauled Underdark subclasses in D&D 5e.",
+    "rationale": "The recent overhaul of Underdark subclasses in Unearthed Arcana is a hot topic within the community.",
+    "fixture_hint": "class",
+    "search_keyword": "D&D overhauls Underdark subclasses in new Unearthed Arcana",
+    "created_date": "2026-12-14",
+    "status": "pending",
+    "brief_id": "fecfc736757d"
+  },
+  {
+    "system": "dnd5e",
+    "title": "Heroes’ Feast: Cooking with Game Mechanics",
+    "angle": "Analyze how the new recipes in Heroes’ Feast can be integrated into gameplay to enhance role-playing experiences.",
+    "rationale": "The release of 'Heroes’ Feast: Legends of the Table' aligns culinary delights with gaming, sparking interest.",
+    "fixture_hint": "item",
+    "search_keyword": "Cooking up adventure with Heroes’ Feast: Legends of the Table",
+    "created_date": "2026-12-14",
+    "status": "pending",
+    "brief_id": "1235a06653a2"
+  },
+  {
+    "system": "dnd5e",
+    "title": "Hero Forge Acquisition: What It Means for Your Game",
+    "angle": "Discuss the potential changes to D&D gameplay following Wizards of the Coast's acquisition of Hero Forge.",
+    "rationale": "The acquisition of Hero Forge by Wizards of the Coast is a significant development in the D&D community.",
+    "fixture_hint": "item",
+    "search_keyword": "Podcast #426 livestream: D&D acquires Hero Forge",
+    "created_date": "2026-12-14",
+    "status": "pending",
+    "brief_id": "ba00093da622"
+  },
+  {
+    "system": "shadowdark",
+    "title": "Unveiling the New Shadowdark Detectives",
+    "angle": "Delve into the tactical advantages and unique abilities of Shadowdark's new detective class.",
+    "rationale": "The introduction of new detective mechanics in Shadowdark is generating buzz among players.",
+    "fixture_hint": "class",
+    "search_keyword": "Elementary Tactics: Shadowdark's New Detectives",
+    "created_date": "2026-12-14",
+    "status": "pending",
+    "brief_id": "359e735ae3a6"
+  },
+  {
+    "system": "shadowdark",
+    "title": "Purge the Shadows: Exorcisms in Shadowdark",
+    "angle": "Investigate the mechanics and effectiveness of exorcism rituals in Shadowdark RPG.",
+    "rationale": "Exorcisms in Shadowdark are a current point of intrigue and discussion in the community.",
+    "fixture_hint": "spell",
+    "search_keyword": "Exorcisms in Shadowdark: Purging the Dark",
+    "created_date": "2026-12-14",
+    "status": "pending",
+    "brief_id": "fe72ab01343b"
+  },
+  {
+    "system": "shadowdark",
+    "title": "The Urban Rogue: Navigating Cityscapes in Shadowdark",
+    "angle": "Explore how the urban rogue class adapts to Shadowdark's city environments.",
+    "rationale": "With the rising interest in urban settings within Shadowdark, the urban rogue class is gaining attention.",
+    "fixture_hint": "class",
+    "search_keyword": "The Rise of the Urban Rogue in Shadowdark",
+    "created_date": "2026-12-14",
+    "status": "pending",
+    "brief_id": "666ad37e4394"
+  },
+  {
+    "system": "dcc",
+    "title": "Celestial Fury: DCC's Divine Spell Dynamics",
+    "angle": "Break down the mechanics and impact of the new divine spells in Dungeon Crawl Classics.",
+    "rationale": "The unveiling of new divine spell dynamics is a fresh topic among Dungeon Crawl Classics enthusiasts.",
+    "fixture_hint": "spell",
+    "search_keyword": "Celestial Fury: DCC's New Divine Spells Unveiled",
+    "created_date": "2026-12-14",
+    "status": "pending",
+    "brief_id": "f2ea44674781"
+  },
+  {
+    "system": "dcc",
+    "title": "Wyrm's Fury: Harnessing Dragon Magic in DCC",
+    "angle": "Examine the introduction and implications of dragon magic within Dungeon Crawl Classics.",
+    "rationale": "The release of new dragon-related magic is sparking conversations in the DCC community.",
+    "fixture_hint": "spell",
+    "search_keyword": "Wyrm's Fury: Dragon Magic Unveiled in DCC",
+    "created_date": "2026-12-14",
+    "status": "pending",
+    "brief_id": "7c2b5bf636b0"
+  },
+  {
+    "system": "dcc",
+    "title": "Divine Warriors: New Vows and Powers",
+    "angle": "Detail the new vows and divine powers available to paladins in DCC.",
+    "rationale": "The expansion of paladin abilities through new vows is of high interest to DCC players.",
+    "fixture_hint": "class",
+    "search_keyword": "Divine Warriors: Paladin's New Vows",
+    "created_date": "2026-12-14",
+    "status": "pending",
+    "brief_id": "c7b9bc126c3c"
+  },
+  {
+    "system": "dnd5e",
     "title": "Urban Druids: Nature's Call in the City",
     "angle": "Explore how the new urban druid subclass adapts nature magic to bustling cityscapes.",
     "rationale": "The introduction of the urban druid subclass in D&D Beyond is a hot topic.",
