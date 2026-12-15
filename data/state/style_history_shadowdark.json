@@ -1872,5 +1872,15 @@
       "spice": [],
       "tts_voice_id": "onyx"
     }
+  },
+  "2026-12-15": {
+    "rules_myth": {
+      "angle": "quick_example",
+      "voice": "strict_referee",
+      "tone": "dry",
+      "persona": "rules_referee",
+      "spice": [],
+      "tts_voice_id": "nova"
+    }
   }
 }
