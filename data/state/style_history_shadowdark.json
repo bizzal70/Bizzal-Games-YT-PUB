@@ -1904,5 +1904,17 @@
       ],
       "tts_voice_id": "ash"
     }
+  },
+  "2026-12-18": {
+    "monster_tactic": {
+      "angle": "common_mistake",
+      "voice": "strict_referee",
+      "tone": "gritty",
+      "persona": "tactical_analyst",
+      "spice": [
+        "sardonic"
+      ],
+      "tts_voice_id": "echo"
+    }
   }
 }
