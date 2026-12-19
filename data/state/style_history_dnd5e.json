@@ -1910,5 +1910,17 @@
       ],
       "tts_voice_id": "sage"
     }
+  },
+  "2026-12-19": {
+    "item_spotlight": {
+      "angle": "clever_use",
+      "voice": "rules_lawyer",
+      "tone": "heroic",
+      "persona": "clever_table_vet",
+      "spice": [
+        "sardonic"
+      ],
+      "tts_voice_id": "ash"
+    }
   }
 }

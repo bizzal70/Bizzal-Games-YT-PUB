@@ -1916,5 +1916,17 @@
       ],
       "tts_voice_id": "echo"
     }
+  },
+  "2026-12-19": {
+    "rules_ruling": {
+      "angle": "fast_ruling",
+      "voice": "torchbearer_ref",
+      "tone": "gritty",
+      "persona": "rules_referee",
+      "spice": [
+        "deadpan"
+      ],
+      "tts_voice_id": "onyx"
+    }
   }
 }
