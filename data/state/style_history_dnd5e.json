@@ -1922,5 +1922,17 @@
       ],
       "tts_voice_id": "ash"
     }
+  },
+  "2026-12-20": {
+    "encounter_seed": {
+      "angle": "time_pressure",
+      "voice": "gritty_dm",
+      "tone": "gritty",
+      "persona": "dm_story_coach",
+      "spice": [
+        "punchy"
+      ],
+      "tts_voice_id": "onyx"
+    }
   }
 }

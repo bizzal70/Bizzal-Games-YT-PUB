@@ -1928,5 +1928,17 @@
       ],
       "tts_voice_id": "onyx"
     }
+  },
+  "2026-12-20": {
+    "item_spotlight": {
+      "angle": "clever_use",
+      "voice": "torchbearer_ref",
+      "tone": "dry",
+      "persona": "dungeon_gear_mentor",
+      "spice": [
+        "wry"
+      ],
+      "tts_voice_id": "ash"
+    }
   }
 }
