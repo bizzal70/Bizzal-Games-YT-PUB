@@ -1940,5 +1940,17 @@
       ],
       "tts_voice_id": "ash"
     }
+  },
+  "2026-12-21": {
+    "encounter_seed": {
+      "angle": "twist",
+      "voice": "torchbearer_ref",
+      "tone": "gritty",
+      "persona": "dm_story_coach",
+      "spice": [
+        "wry"
+      ],
+      "tts_voice_id": "echo"
+    }
   }
 }

@@ -1934,5 +1934,15 @@
       ],
       "tts_voice_id": "onyx"
     }
+  },
+  "2026-12-21": {
+    "rules_myth": {
+      "angle": "dm_callout",
+      "voice": "gritty_dm",
+      "tone": "dry",
+      "persona": "rules_referee",
+      "spice": [],
+      "tts_voice_id": "echo"
+    }
   }
 }
