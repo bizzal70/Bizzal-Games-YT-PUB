@@ -1,6 +1,105 @@
 [
   {
     "system": "dnd5e",
+    "title": "Unionizing the Underdark: D&D 5e's Workers' Revolution",
+    "angle": "Explore the implications of unionization among NPC guilds and factions within the Underdark.",
+    "rationale": "With over 67% of Dungeons & Dragons employees voting for union, this topic leverages current events to explore labor dynamics in-game.",
+    "fixture_hint": "rule",
+    "search_keyword": "Over 67% of Dungeons & Dragons employees voted for union",
+    "created_date": "2026-12-21",
+    "status": "pending",
+    "brief_id": "3d0768d3eba1"
+  },
+  {
+    "system": "dnd5e",
+    "title": "Reptilian Resurgence: D&D's Cult of the Reptile God",
+    "angle": "Dive into the mechanics and history of the Cult of the Reptile God as it makes a comeback.",
+    "rationale": "Goodman Games announces Against the Cult of the Reptile God remake, sparking interest in this classic adventure.",
+    "fixture_hint": "creature",
+    "search_keyword": "Goodman Game announces Against the Cult of the Reptile God remake",
+    "created_date": "2026-12-21",
+    "status": "pending",
+    "brief_id": "d3da7586d2f1"
+  },
+  {
+    "system": "dnd5e",
+    "title": "The Fighter's Path: Steel & Skill in D&D 5e",
+    "angle": "Analyze the latest updates to the Fighter class in anticipation of the upcoming Steel & Skill guide.",
+    "rationale": "The announcement of Steel & Skill: The Complete Fighter's Field Guide for 2027 brings attention to Fighter class updates.",
+    "fixture_hint": "class",
+    "search_keyword": "In 2027 it's time for Steel & Skill: The Complete Fighter's Field Guide",
+    "created_date": "2026-12-21",
+    "status": "pending",
+    "brief_id": "945adc17354f"
+  },
+  {
+    "system": "shadowdark",
+    "title": "Secrets of the Tome: Shadowdark's Most Coveted Spells",
+    "angle": "Dissect the allure and mechanics of the most enigmatic spells from the Secrets of the Tome.",
+    "rationale": "With Secrets of the Tome ending soon, players are eager to understand its powerful spells.",
+    "fixture_hint": "spell",
+    "search_keyword": "Secrets of the Tome ends in TWO DAYS!",
+    "created_date": "2026-12-21",
+    "status": "pending",
+    "brief_id": "11d7b65dc011"
+  },
+  {
+    "system": "shadowdark",
+    "title": "The Union of Shadows: Shadowdark's Take on Organized Labor",
+    "angle": "Investigate how Shadowdark handles themes of unionization within its game world.",
+    "rationale": "The real-world discussions around unionization in the TTRPG industry invite an in-game exploration of similar themes.",
+    "fixture_hint": "rule",
+    "search_keyword": "Over 67% of Dungeons & Dragons employees voted for union",
+    "created_date": "2026-12-21",
+    "status": "pending",
+    "brief_id": "9a3e6bd3e9b1"
+  },
+  {
+    "system": "shadowdark",
+    "title": "Into the Reptile's Lair: Shadowdark's Serpent Cults",
+    "angle": "Explore the mechanics and lore of serpent cults within Shadowdark, inspired by classic fantasy tropes.",
+    "rationale": "The remake of Against the Cult of the Reptile God prompts renewed interest in reptilian cults across RPGs.",
+    "fixture_hint": "creature",
+    "search_keyword": "Goodman Game announces Against the Cult of the Reptile God remake",
+    "created_date": "2026-12-21",
+    "status": "pending",
+    "brief_id": "b6db8dfcbaba"
+  },
+  {
+    "system": "dcc",
+    "title": "Divine Spellcraft: The Reptile God's Influence in DCC",
+    "angle": "Examine divine spells linked to reptilian deities and their impact on gameplay.",
+    "rationale": "The announcement of a Reptile God remake highlights the significance of reptilian themes in RPGs.",
+    "fixture_hint": "spell",
+    "search_keyword": "Goodman Game announces Against the Cult of the Reptile God remake",
+    "created_date": "2026-12-21",
+    "status": "pending",
+    "brief_id": "8b07000dfa8d"
+  },
+  {
+    "system": "dcc",
+    "title": "Unionized Chaos: DCC’s Anarchic Guilds",
+    "angle": "Delve into how Dungeon Crawl Classics approaches the concept of guilds and unions within its chaotic framework.",
+    "rationale": "The unionization trend in the TTRPG industry provides a backdrop to explore organized groups in DCC.",
+    "fixture_hint": "rule",
+    "search_keyword": "Over 67% of Dungeons & Dragons employees voted for union",
+    "created_date": "2026-12-21",
+    "status": "pending",
+    "brief_id": "050281e52c26"
+  },
+  {
+    "system": "dcc",
+    "title": "Warrior's Path: DCC's Fighter Class Evolution",
+    "angle": "Investigate the Fighter class mechanics in the context of DCC's unique system.",
+    "rationale": "The upcoming Steel & Skill guide for Fighters in D&D draws attention to similar class evolutions in DCC.",
+    "fixture_hint": "class",
+    "search_keyword": "In 2027 it's time for Steel & Skill: The Complete Fighter's Field Guide",
+    "created_date": "2026-12-21",
+    "status": "pending",
+    "brief_id": "3c3d48b56322"
+  },
+  {
+    "system": "dnd5e",
     "title": "Unearthed Arcana: Underdark Subclasses Revamped",
     "angle": "Explore the new mechanics and features of the overhauled Underdark subclasses in D&D 5e.",
     "rationale": "The recent overhaul of Underdark subclasses in Unearthed Arcana is a hot topic within the community.",
