@@ -1944,5 +1944,15 @@
       "spice": [],
       "tts_voice_id": "echo"
     }
+  },
+  "2026-12-22": {
+    "class_spotlight": {
+      "angle": "early_power_spike",
+      "voice": "gritty_dm",
+      "tone": "dry",
+      "persona": "class_mentor",
+      "spice": [],
+      "tts_voice_id": "onyx"
+    }
   }
 }

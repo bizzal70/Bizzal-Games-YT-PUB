@@ -1952,5 +1952,15 @@
       ],
       "tts_voice_id": "echo"
     }
+  },
+  "2026-12-22": {
+    "rules_myth": {
+      "angle": "quick_example",
+      "voice": "torchbearer_ref",
+      "tone": "gritty",
+      "persona": "rules_referee",
+      "spice": [],
+      "tts_voice_id": "echo"
+    }
   }
 }

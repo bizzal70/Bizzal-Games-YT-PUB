@@ -1812,5 +1812,15 @@
       ],
       "tts_voice_id": "onyx"
     }
+  },
+  "2026-12-22": {
+    "rules_ruling": {
+      "angle": "dice_chain_use",
+      "voice": "grim_referee",
+      "tone": "neutral",
+      "persona": "rules_referee",
+      "spice": [],
+      "tts_voice_id": "ash"
+    }
   }
 }
