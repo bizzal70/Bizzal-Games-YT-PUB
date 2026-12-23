@@ -1962,5 +1962,17 @@
       "spice": [],
       "tts_voice_id": "echo"
     }
+  },
+  "2026-12-23": {
+    "spell_use_case": {
+      "angle": "best_moment",
+      "voice": "strict_referee",
+      "tone": "dry",
+      "persona": "arcane_survival_coach",
+      "spice": [
+        "punchy"
+      ],
+      "tts_voice_id": "ash"
+    }
   }
 }
