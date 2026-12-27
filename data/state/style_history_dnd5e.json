@@ -1998,5 +1998,17 @@
       ],
       "tts_voice_id": "alloy"
     }
+  },
+  "2026-12-27": {
+    "encounter_seed": {
+      "angle": "time_pressure",
+      "voice": "gritty_dm",
+      "tone": "gritty",
+      "persona": "dm_story_coach",
+      "spice": [
+        "deadpan"
+      ],
+      "tts_voice_id": "echo"
+    }
   }
 }
