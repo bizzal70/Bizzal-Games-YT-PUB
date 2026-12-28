@@ -1,6 +1,105 @@
 [
   {
     "system": "dnd5e",
+    "title": "Xorn: The Treasure Hunters' Nightmare",
+    "angle": "Explore the Xorn's unique ability to detect and devour precious metals and gems.",
+    "rationale": "The recent focus on the Xorn in Monster ENCyclopedia highlights its intriguing nature.",
+    "fixture_hint": "creature",
+    "search_keyword": "Monster ENCyclopedia: Xorn",
+    "created_date": "2026-12-28",
+    "status": "pending",
+    "brief_id": "f406f774136e"
+  },
+  {
+    "system": "dnd5e",
+    "title": "Errata Insights: D&D Beyond's Latest Tweaks",
+    "angle": "A deep dive into the latest errata and how it impacts gameplay for D&D 5e.",
+    "rationale": "D&D Beyond's recent errata release is a hot topic, affecting players' experiences.",
+    "fixture_hint": "rule",
+    "search_keyword": "D&D Beyond releases errata for D&D Beyond Drops content",
+    "created_date": "2026-12-28",
+    "status": "pending",
+    "brief_id": "975504acbed8"
+  },
+  {
+    "system": "dnd5e",
+    "title": "Vox Machina's Legacy: Impact on 5e Campaigns",
+    "angle": "How the series influenced campaign design and character development in D&D 5e.",
+    "rationale": "With the series ending soon, it's a prime time to reflect on its influence.",
+    "fixture_hint": "rule",
+    "search_keyword": "The Legend of Vox Machina's final season comes out in April 2027",
+    "created_date": "2026-12-28",
+    "status": "pending",
+    "brief_id": "b6c5c3df88bb"
+  },
+  {
+    "system": "shadowdark",
+    "title": "Reptile Gods Reimagined: Shadowdark's Deadly Deities",
+    "angle": "Analyze how Shadowdark's approach to reptilian deities differs from traditional interpretations.",
+    "rationale": "The announcement of a remake highlights ongoing interest in reptilian themes.",
+    "fixture_hint": "creature",
+    "search_keyword": "Goodman Game announces Against the Cult of the Reptile God remake",
+    "created_date": "2026-12-28",
+    "status": "pending",
+    "brief_id": "e980cff50a34"
+  },
+  {
+    "system": "shadowdark",
+    "title": "Miniatures Revived: Shadowdark's Nostalgic Touch",
+    "angle": "The role of classic miniatures in enhancing Shadowdark's gameplay experience.",
+    "rationale": "With the resurgence of 1980s miniatures, nostalgic elements are gaining traction.",
+    "fixture_hint": "item",
+    "search_keyword": "You can get miniatures from the 1980s D&D cartoon!",
+    "created_date": "2026-12-28",
+    "status": "pending",
+    "brief_id": "f07dbe1d683a"
+  },
+  {
+    "system": "shadowdark",
+    "title": "Shadowdark's Warrior: A Class Apart",
+    "angle": "An analysis of the unique mechanics that define the Warrior class in Shadowdark.",
+    "rationale": "Warrior classes are a perennial topic, especially with new class discussions trending.",
+    "fixture_hint": "class",
+    "search_keyword": "Podcast #428 livestream: Reptile gods, Stormbringer, new D&D designers",
+    "created_date": "2026-12-28",
+    "status": "pending",
+    "brief_id": "44772cf97d27"
+  },
+  {
+    "system": "dcc",
+    "title": "Against the Cult: DCC's Reptile God Challenge",
+    "angle": "Examining the mechanics and challenges of facing reptile cults in DCC.",
+    "rationale": "With a remake announcement, interest in this theme is rejuvenated.",
+    "fixture_hint": "creature",
+    "search_keyword": "Goodman Game announces Against the Cult of the Reptile God remake",
+    "created_date": "2026-12-28",
+    "status": "pending",
+    "brief_id": "e5d2f7eeda4c"
+  },
+  {
+    "system": "dcc",
+    "title": "DCC's Divine Wrath: The Power of Celestial Fury",
+    "angle": "Unpacking the potent divine spells that shape DCC's magical landscape.",
+    "rationale": "Divine magic remains a consistent point of intrigue among players.",
+    "fixture_hint": "spell",
+    "search_keyword": "Celestial Fury: DCC's Divine Spell Dynamics",
+    "created_date": "2026-12-28",
+    "status": "pending",
+    "brief_id": "a9c0570b1fb6"
+  },
+  {
+    "system": "dcc",
+    "title": "The Reptile Rebellion: When Cults Meet Chaos",
+    "angle": "How DCC's chaotic elements redefine the classic reptile cult scenario.",
+    "rationale": "The remake's announcement has reignited interest in cult-based adventures.",
+    "fixture_hint": "creature",
+    "search_keyword": "Goodman Game announces Against the Cult of the Reptile God remake",
+    "created_date": "2026-12-28",
+    "status": "pending",
+    "brief_id": "12c13bddd7d8"
+  },
+  {
+    "system": "dnd5e",
     "title": "Unionizing the Underdark: D&D 5e's Workers' Revolution",
     "angle": "Explore the implications of unionization among NPC guilds and factions within the Underdark.",
     "rationale": "With over 67% of Dungeons & Dragons employees voting for union, this topic leverages current events to explore labor dynamics in-game.",
