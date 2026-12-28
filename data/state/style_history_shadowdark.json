@@ -2016,5 +2016,17 @@
       "spice": [],
       "tts_voice_id": "echo"
     }
+  },
+  "2026-12-28": {
+    "encounter_seed": {
+      "angle": "moral_choice",
+      "voice": "strict_referee",
+      "tone": "gritty",
+      "persona": "dm_story_coach",
+      "spice": [
+        "sardonic"
+      ],
+      "tts_voice_id": "onyx"
+    }
   }
 }
