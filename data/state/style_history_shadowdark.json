@@ -2028,5 +2028,17 @@
       ],
       "tts_voice_id": "onyx"
     }
+  },
+  "2026-12-29": {
+    "rules_myth": {
+      "angle": "dm_callout",
+      "voice": "grim_warden",
+      "tone": "dry",
+      "persona": "rules_referee",
+      "spice": [
+        "sardonic"
+      ],
+      "tts_voice_id": "onyx"
+    }
   }
 }

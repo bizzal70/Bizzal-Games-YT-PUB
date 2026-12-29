@@ -2022,5 +2022,17 @@
       ],
       "tts_voice_id": "sage"
     }
+  },
+  "2026-12-29": {
+    "class_spotlight": {
+      "angle": "subclass_identity",
+      "voice": "friendly_vet",
+      "tone": "dry",
+      "persona": "class_mentor",
+      "spice": [
+        "punchy"
+      ],
+      "tts_voice_id": "ash"
+    }
   }
 }

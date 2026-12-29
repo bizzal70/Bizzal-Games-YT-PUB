@@ -1886,5 +1886,15 @@
       "spice": [],
       "tts_voice_id": "fable"
     }
+  },
+  "2026-12-29": {
+    "rules_ruling": {
+      "angle": "dice_chain_use",
+      "voice": "chaos_herald",
+      "tone": "gritty",
+      "persona": "rules_referee",
+      "spice": [],
+      "tts_voice_id": "fable"
+    }
   }
 }
