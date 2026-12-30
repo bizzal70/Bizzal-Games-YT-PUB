@@ -2040,5 +2040,17 @@
       ],
       "tts_voice_id": "onyx"
     }
+  },
+  "2026-12-30": {
+    "spell_use_case": {
+      "angle": "dm_twist",
+      "voice": "strict_referee",
+      "tone": "gritty",
+      "persona": "arcane_survival_coach",
+      "spice": [
+        "wry"
+      ],
+      "tts_voice_id": "onyx"
+    }
   }
 }

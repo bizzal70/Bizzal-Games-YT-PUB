@@ -2034,5 +2034,17 @@
       ],
       "tts_voice_id": "ash"
     }
+  },
+  "2026-12-30": {
+    "monster_tactic": {
+      "angle": "counterplay",
+      "voice": "gritty_dm",
+      "tone": "dry",
+      "persona": "tactical_analyst",
+      "spice": [
+        "punchy"
+      ],
+      "tts_voice_id": "echo"
+    }
   }
 }
