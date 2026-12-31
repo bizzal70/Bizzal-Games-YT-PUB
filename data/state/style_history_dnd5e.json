@@ -2046,5 +2046,17 @@
       ],
       "tts_voice_id": "echo"
     }
+  },
+  "2026-12-31": {
+    "spell_use_case": {
+      "angle": "dm_counterplay",
+      "voice": "rules_lawyer",
+      "tone": "dry",
+      "persona": "clever_table_vet",
+      "spice": [
+        "deadpan"
+      ],
+      "tts_voice_id": "ash"
+    }
   }
 }

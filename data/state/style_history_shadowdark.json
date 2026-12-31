@@ -2052,5 +2052,15 @@
       ],
       "tts_voice_id": "onyx"
     }
+  },
+  "2026-12-31": {
+    "class_spotlight": {
+      "angle": "early_power_spike",
+      "voice": "strict_referee",
+      "tone": "gritty",
+      "persona": "class_mentor",
+      "spice": [],
+      "tts_voice_id": "echo"
+    }
   }
 }

@@ -1906,5 +1906,15 @@
       "spice": [],
       "tts_voice_id": "onyx"
     }
+  },
+  "2026-12-31": {
+    "encounter_seed": {
+      "angle": "twist",
+      "voice": "chaos_herald",
+      "tone": "gritty",
+      "persona": "dm_story_coach",
+      "spice": [],
+      "tts_voice_id": "onyx"
+    }
   }
 }
