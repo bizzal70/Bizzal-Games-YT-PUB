@@ -1916,5 +1916,15 @@
       "spice": [],
       "tts_voice_id": "onyx"
     }
+  },
+  "2027-01-01": {
+    "class_spotlight": {
+      "angle": "level_1_survival",
+      "voice": "grim_referee",
+      "tone": "gritty",
+      "persona": "class_mentor",
+      "spice": [],
+      "tts_voice_id": "ash"
+    }
   }
 }
