@@ -2074,5 +2074,17 @@
       ],
       "tts_voice_id": "fable"
     }
+  },
+  "2027-01-02": {
+    "rules_ruling": {
+      "angle": "common_table_mistake",
+      "voice": "torchbearer_ref",
+      "tone": "dry",
+      "persona": "rules_referee",
+      "spice": [
+        "deadpan"
+      ],
+      "tts_voice_id": "coral"
+    }
   }
 }
